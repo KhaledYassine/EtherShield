@@ -1,0 +1,6 @@
+# Foundry outputs
+out/
+cache/
+broadcast/
+# Dependencies are installed with forge install
+lib/
