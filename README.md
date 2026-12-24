@@ -46,7 +46,7 @@ Run:
 ```bash
 curl -L https://foundry.paradigm.xyz | bash
 source ~/.bashrc
-foundryup
+foundryup --install v1.11.0
 ```
 
 Verify the installation:
