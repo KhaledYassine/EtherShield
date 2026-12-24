@@ -9,7 +9,7 @@ sudo apt update
 sudo apt install -y git curl build-essential python3 python3-venv python3-pip
 curl -L https://foundry.paradigm.xyz | bash
 source ~/.bashrc
-foundryup
+foundryup --install v1.11.0
 forge --version
 anvil --version
 cast --version

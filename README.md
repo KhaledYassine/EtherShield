@@ -12,7 +12,7 @@ Each team member uses their **own Ubuntu 24.04 LTS environment or VM**. A shared
 |---|---|
 | OS | Ubuntu 24.04 LTS |
 | Solidity compiler | 0.8.24 |
-| Foundry | Same stable release across the team |
+| Foundry | 1.11.0 |
 | OpenZeppelin Contracts | 5.1.0 |
 | Slither | Compatible current release |
 | Python | Python 3 supplied by Ubuntu 24.04 |
