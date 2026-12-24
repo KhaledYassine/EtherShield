@@ -19,6 +19,10 @@ Each team member uses their **own Ubuntu 24.04 LTS environment or VM**. A shared
 
 Foundry's exact release can be checked with `forge --version`, `anvil --version` and `cast --version`. Share the output with the team if versions differ.
 
+## Setup notes
+
+See [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md) for complete setup steps and [docs/TEAM_WORKFLOW.md](docs/TEAM_WORKFLOW.md) for branch rules.
+
 ## 1. Install system prerequisites
 
 On Ubuntu 24.04:
@@ -67,7 +71,6 @@ cd EtherShield
 Run from the repository root:
 
 ```bash
-forge install foundry-rs/forge-std
 forge install OpenZeppelin/openzeppelin-contracts@v5.1.0
 ```
 
@@ -131,10 +134,10 @@ git switch -c feature/<your-assignment>
 
 Use these branch names:
 
-- Person A: `feature/a-environment`
-- Person B: `feature/b-access-control-tx-origin`
-- Person C: `feature/c-signature-replay-frontrunning`
-- Person D: `feature/d-dos-scanner`
+- Person A: `reentrancy`
+- Person B: `access-control` and `tx-origin`
+- Person C: `signature-replay` and `front-running`
+- Person D: `dos` and `scanner`
 
 Push only your feature branch:
 

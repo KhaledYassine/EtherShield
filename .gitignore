@@ -2,5 +2,11 @@
 out/
 cache/
 broadcast/
+
 # Dependencies are installed with forge install
 lib/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
